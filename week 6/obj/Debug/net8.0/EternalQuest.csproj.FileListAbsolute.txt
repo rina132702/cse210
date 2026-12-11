@@ -1,0 +1,14 @@
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 6\bin\Debug\net8.0\EternalQuest.exe
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 6\bin\Debug\net8.0\EternalQuest.deps.json
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 6\bin\Debug\net8.0\EternalQuest.runtimeconfig.json
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 6\bin\Debug\net8.0\EternalQuest.dll
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 6\bin\Debug\net8.0\EternalQuest.pdb
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 6\obj\Debug\net8.0\EternalQuest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 6\obj\Debug\net8.0\EternalQuest.AssemblyInfoInputs.cache
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 6\obj\Debug\net8.0\EternalQuest.AssemblyInfo.cs
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 6\obj\Debug\net8.0\EternalQuest.csproj.CoreCompileInputs.cache
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 6\obj\Debug\net8.0\EternalQuest.dll
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 6\obj\Debug\net8.0\refint\EternalQuest.dll
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 6\obj\Debug\net8.0\EternalQuest.pdb
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 6\obj\Debug\net8.0\EternalQuest.genruntimeconfig.cache
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 6\obj\Debug\net8.0\ref\EternalQuest.dll
