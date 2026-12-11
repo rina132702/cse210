@@ -1,0 +1,14 @@
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YoutubeVideos\onlineordering\bin\Debug\net8.0\onlineordering.exe
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YoutubeVideos\onlineordering\bin\Debug\net8.0\onlineordering.deps.json
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YoutubeVideos\onlineordering\bin\Debug\net8.0\onlineordering.runtimeconfig.json
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YoutubeVideos\onlineordering\bin\Debug\net8.0\onlineordering.dll
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YoutubeVideos\onlineordering\bin\Debug\net8.0\onlineordering.pdb
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YoutubeVideos\onlineordering\obj\Debug\net8.0\onlineordering.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YoutubeVideos\onlineordering\obj\Debug\net8.0\onlineordering.AssemblyInfoInputs.cache
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YoutubeVideos\onlineordering\obj\Debug\net8.0\onlineordering.AssemblyInfo.cs
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YoutubeVideos\onlineordering\obj\Debug\net8.0\onlineordering.csproj.CoreCompileInputs.cache
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YoutubeVideos\onlineordering\obj\Debug\net8.0\onlineordering.dll
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YoutubeVideos\onlineordering\obj\Debug\net8.0\refint\onlineordering.dll
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YoutubeVideos\onlineordering\obj\Debug\net8.0\onlineordering.pdb
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YoutubeVideos\onlineordering\obj\Debug\net8.0\onlineordering.genruntimeconfig.cache
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YoutubeVideos\onlineordering\obj\Debug\net8.0\ref\onlineordering.dll
