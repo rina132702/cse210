@@ -1,0 +1,14 @@
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YouTubeVideos\bin\Debug\net10.0\YouTubeVideos.exe
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YouTubeVideos\bin\Debug\net10.0\YouTubeVideos.deps.json
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YouTubeVideos\bin\Debug\net10.0\YouTubeVideos.runtimeconfig.json
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YouTubeVideos\bin\Debug\net10.0\YouTubeVideos.dll
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YouTubeVideos\bin\Debug\net10.0\YouTubeVideos.pdb
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YouTubeVideos\obj\Debug\net10.0\YouTubeVideos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YouTubeVideos\obj\Debug\net10.0\YouTubeVideos.AssemblyInfoInputs.cache
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YouTubeVideos\obj\Debug\net10.0\YouTubeVideos.AssemblyInfo.cs
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YouTubeVideos\obj\Debug\net10.0\YouTubeVideos.csproj.CoreCompileInputs.cache
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YouTubeVideos\obj\Debug\net10.0\YouTubeVideos.dll
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YouTubeVideos\obj\Debug\net10.0\refint\YouTubeVideos.dll
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YouTubeVideos\obj\Debug\net10.0\YouTubeVideos.pdb
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YouTubeVideos\obj\Debug\net10.0\YouTubeVideos.genruntimeconfig.cache
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 4\YouTubeVideos\obj\Debug\net10.0\ref\YouTubeVideos.dll
