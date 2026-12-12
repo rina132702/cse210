@@ -1,0 +1,14 @@
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 5\bin\Debug\net8.0\Mindfulness.exe
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 5\bin\Debug\net8.0\Mindfulness.deps.json
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 5\bin\Debug\net8.0\Mindfulness.runtimeconfig.json
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 5\bin\Debug\net8.0\Mindfulness.dll
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 5\bin\Debug\net8.0\Mindfulness.pdb
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 5\obj\Debug\net8.0\Mindfulness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 5\obj\Debug\net8.0\Mindfulness.AssemblyInfoInputs.cache
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 5\obj\Debug\net8.0\Mindfulness.AssemblyInfo.cs
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 5\obj\Debug\net8.0\Mindfulness.csproj.CoreCompileInputs.cache
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 5\obj\Debug\net8.0\Mindfulness.dll
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 5\obj\Debug\net8.0\refint\Mindfulness.dll
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 5\obj\Debug\net8.0\Mindfulness.pdb
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 5\obj\Debug\net8.0\Mindfulness.genruntimeconfig.cache
+C:\Users\18086\OneDrive - BYU-Pathway Worldwide\Coding\CSE210\week 5\obj\Debug\net8.0\ref\Mindfulness.dll

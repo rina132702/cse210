@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "Q50qoN3VFN0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\18086\\OneDrive - BYU-Pathway Worldwide\\Coding\\CSE210\\week 5\\Mindfulness.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\18086\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.33\\microsoft.netcore.app.ref.8.0.33.nupkg.sha512",
+    "C:\\Users\\18086\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.33\\microsoft.windowsdesktop.app.ref.8.0.33.nupkg.sha512",
+    "C:\\Users\\18086\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.33\\microsoft.aspnetcore.app.ref.8.0.33.nupkg.sha512",
+    "C:\\Users\\18086\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.33\\microsoft.netcore.app.host.win-x64.8.0.33.nupkg.sha512"
+  ],
+  "logs": []
+}
